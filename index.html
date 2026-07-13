@@ -253,7 +253,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css">
     <!-- Mickidum Accessibility Toolbar lazy-loaded by runtime -->
     <style id="zappy-critical-above-fold-css">
-html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{box-sizing:inherit}body{margin:0;min-width:320px;overflow-x:clip}img,svg,video{max-width:100%;height:auto}main{display:block}.container{width:min(100% - 32px,1200px);margin-inline:auto}.navbar,nav.navbar,header .navbar,header[role="banner"]{position:relative;z-index:1000;width:100%}.nav-container,.navbar .container{display:flex;align-items:center;justify-content:space-between;min-height:64px}.logo,.logo-link img{display:block;width:35px;height:35px;object-fit:contain}.nav-menu,#navMenu{list-style:none}.fa,.fas,.far,.fab,.fa-solid,.fa-regular,.fa-brands{display:inline-block;min-width:1em;text-align:center}html:not(#zappy-noop)[data-zappy-site-type="ecommerce"] .phone-header-btn,html:not(#zappy-noop) .navbar:has(.nav-ecommerce-icons)>.phone-header-btn{display:none!important;visibility:hidden!important;width:0!important;height:0!important;pointer-events:none!important}.hero-section,.index-hero-section,section[class*="hero"]{position:relative;overflow:hidden;min-height:560px}.hero-bg-wrapper,.hero-bg-image,section[class*="hero"] [class*="hero-bg"]{position:absolute;inset:0;width:100%;height:100%}.hero-bg-wrapper img,.hero-bg-image img,section[class*="hero"] [data-hero-bg],section[class*="hero"] img[data-hero-background="true"]{width:100%!important;height:100%!important;object-fit:cover!important;display:block}.hero-content,section[class*="hero"] .container{position:relative;z-index:2}@media(max-width:768px){:root{--header-height:72px;--total-header-height:72px;--zappy-mobile-menu-top:72px}html[data-zappy-site-type="ecommerce"] body{padding-top:var(--total-header-height,72px)}html[data-zappy-site-type="ecommerce"] body>nav.navbar,html[data-zappy-site-type="ecommerce"] body>.navbar:not(.zappy-catalog-menu){position:fixed!important;top:0;left:0;right:0;z-index:100000;width:100%;margin-bottom:0}.zappy-catalog-menu{position:fixed;top:var(--header-height,72px);left:0;right:0;z-index:99999}.nav-container,.navbar .container{min-height:60px}.nav-menu,#navMenu{max-width:100vw;overflow-x:hidden}.hero-section,.index-hero-section,section[class*="hero"]{min-height:100svh}.hero-bg-wrapper,.hero-bg-image,.hero-scrim{min-height:100svh}}
+html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{box-sizing:inherit}body{margin:0;min-width:320px;overflow-x:clip}img,svg,video{max-width:100%;height:auto}main{display:block}.container{width:min(100% - 32px,1200px);margin-inline:auto}.navbar,nav.navbar,header .navbar,header[role="banner"]{position:relative;z-index:1000;width:100%}.nav-container,.navbar .container{display:flex;align-items:center;justify-content:space-between;min-height:64px}.logo,.logo-link img{display:block;width:35px;height:35px;object-fit:contain}.nav-menu,#navMenu{list-style:none}.fa,.fas,.far,.fab,.fa-solid,.fa-regular,.fa-brands{display:inline-block;min-width:1em;text-align:center}html:not(#zappy-noop)[data-zappy-site-type="ecommerce"] .phone-header-btn,html:not(#zappy-noop) .navbar:has(.nav-ecommerce-icons)>.phone-header-btn{display:none!important;visibility:hidden!important;width:0!important;height:0!important;pointer-events:none!important}.zappy-preview-empty-store-cta{display:none!important;visibility:hidden!important;height:0!important;max-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important}.hero-section,.index-hero-section,section[class*="hero"]{position:relative;overflow:hidden;min-height:560px}.hero-bg-wrapper,.hero-bg-image,section[class*="hero"] [class*="hero-bg"]{position:absolute;inset:0;width:100%;height:100%}.hero-bg-wrapper img,.hero-bg-image img,section[class*="hero"] [data-hero-bg],section[class*="hero"] img[data-hero-background="true"]{width:100%!important;height:100%!important;object-fit:cover!important;display:block}.hero-content,section[class*="hero"] .container{position:relative;z-index:2}@media(max-width:768px){:root{--header-height:72px;--total-header-height:72px;--zappy-mobile-menu-top:72px}html[data-zappy-site-type="ecommerce"] body{padding-top:var(--total-header-height,72px)}html[data-zappy-site-type="ecommerce"] body>nav.navbar,html[data-zappy-site-type="ecommerce"] body>.navbar:not(.zappy-catalog-menu){position:fixed!important;top:0;left:0;right:0;z-index:100000;width:100%;margin-bottom:0}.zappy-catalog-menu{position:fixed;top:var(--header-height,72px);left:0;right:0;z-index:99999}.nav-container,.navbar .container{min-height:60px}.nav-menu,#navMenu{max-width:100vw;overflow-x:hidden}.hero-section,.index-hero-section,section[class*="hero"]{min-height:100svh}.hero-bg-wrapper,.hero-bg-image,.hero-scrim{min-height:100svh}}
 </style>
     <link rel="preload" href="/styles.css" as="style">
     <link rel="stylesheet" href="/styles.css" media="print" onload="this.media='all'">
@@ -353,10 +353,10 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
 <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
   <nav class="navbar">
   <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-    <svg style="display:block !important" class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
       <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
-    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display:none !important">
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
       <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
   </button>
@@ -837,21 +837,21 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
 </script>
   
   <main id="main">
-    <section data-band-index="0" id="hero" class="index-hero-section" data-layout-spec="בית-hero" data-hero-treatment="fade-bleed" data-hero-type="fullscreen-scrim" style="--hero-fade-color: var(--bg-light);">
-  <img loading="eager" fetchpriority="high" class="hero-fade-img" data-hero-bg="true" data-placeholder="index-hero-image-1" data-context="A refined social media manager workspace in warm studio lighting. In the foreground, a modern smartphone displays a polished, elegant Instagram feed with rose-toned branding, soft floral elements, and lifestyle content. Beside the phone, delicate dried roses and a taupe linen fabric create an upscale event-styling atmosphere. The background is softly blurred, suggesting a bright, airy studio with natural light. The composition is weighted to the right side of the frame, leaving the left side clean and minimal for text overlay." width="1200" height="800" src="/assets/site-index-hero-image-1.webp" alt="ניהול סושיאל לעסקים ואירועים" decoding="async">
+    <section data-band-index="0" id="hero" class="index-hero-section" data-layout-spec="בית-hero" data-hero-treatment="fade-bleed" data-hero-type="fullscreen-scrim" style="--hero-fade-color: var(--bg-light);" data-zappy-content-align="center-left">
+  <img loading="eager" fetchpriority="high" class="hero-fade-img" data-hero-bg="true" data-placeholder="index-hero-image-1" data-context="A refined social media manager workspace in warm studio lighting. In the foreground, a modern smartphone displays a polished, elegant Instagram feed with rose-toned branding, soft floral elements, and lifestyle content. Beside the phone, delicate dried roses and a taupe linen fabric create an upscale event-styling atmosphere. The background is softly blurred, suggesting a bright, airy studio with natural light. The composition is weighted to the right side of the frame, leaving the left side clean and minimal for text overlay." width="1200" height="800" src="/assets/site-index-hero-image-1.webp" alt="ניהול סושיאל לעסקים ואירועים" data-hero-background="true" data-element-type="image" data-element-id="img-1783947497168-wyt2cmovf" decoding="async">
 
-  <div class="hero-fade-content">
-    <span class="hero-eyebrow">סטודיו לניהול מדיה חברתית</span>
-    <h1 class="display-xl">הסושיאל שלך בידיים מקצועיות — לעסקים, חתונות ורגעי שיא</h1>
+  <div class="hero-fade-content" data-zappy-align-target="true" style="">
+    <p class="zappy-editable"><span class="hero-eyebrow">סטודיו לניהול מדיה חברתית</span>
+    </p><h1 class="display-xl">הסושיאל שלך בידיים מקצועיות — לעסקים, חתונות ורגעי שיא</h1>
     <h3 class="hero-subtitle">אסטרטגיה, תוכן, רילס וצילום ביום האירוע — הכל עטוף בנגיעה חמה וחגיגית שמחברת בין שיווק דיגיטלי לרגעים הכי מרגשים בחיים</h3>
     
     <div class="hero-cta-row">
-      <a href="#contact" class="btn-primary">לתיאום תכנית סושיאל מותאמת</a>
-      <a href="#services" class="btn-secondary">לצפייה בשירותים</a>
+      <a href="#contact" class="btn-primary" data-element-type="button" data-element-id="btn-1783947497164-jraepgwgz" data-native-element="true">לתיאום תכנית סושיאל מותאמת</a>
+      <a href="#services" class="btn-secondary" data-element-type="button" data-element-id="btn-1783947497164-1j2m2di62" data-native-element="true">לצפייה בשירותים</a>
     </div>
 
     <!-- Decorative rose-branch-flourish -->
-    <div class="hero-decor-rose" aria-hidden="true">
+    <div class="hero-decor-rose" aria-hidden="true" data-zappy-abs-align="true">
       <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M60 180 Q55 140 40 110 Q30 90 45 70 Q55 60 60 50 Q65 40 60 30 Q50 20 35 25" stroke="#C4687A" stroke-width="1.2" fill="none" opacity="0.18"></path>
         <path d="M60 180 Q65 140 80 110 Q90 90 75 70 Q65 60 60 50 Q55 40 60 30 Q70 20 85 25" stroke="#C4687A" stroke-width="1.2" fill="none" opacity="0.18"></path>
@@ -862,7 +862,7 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
     </div>
 
     <!-- Decorative pampas-grass-accent -->
-    <div class="hero-decor-pampas" aria-hidden="true">
+    <div class="hero-decor-pampas" aria-hidden="true" data-zappy-abs-align="true">
       <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M100 150 Q90 120 85 90 Q80 70 90 50 Q100 30 95 10" stroke="#C9A98A" stroke-width="1.5" fill="none" opacity="0.12"></path>
         <path d="M100 150 Q110 120 115 90 Q120 70 110 50 Q100 30 105 10" stroke="#C9A98A" stroke-width="1.5" fill="none" opacity="0.12"></path>
