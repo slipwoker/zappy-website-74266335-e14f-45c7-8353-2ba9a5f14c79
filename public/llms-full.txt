@@ -2,13 +2,13 @@
 
 A social media manager offering professional services for both businesses and special events such as weddings and henna ceremonies. The brand bridges the world of business marketing and cultural/celebratory events, combining strategic content creation with a warm, festive touch. The target clients range from local business owners to families and couples planning milestone life events.
 
-Source: https://la-ros-social-by-talia-74266335.zappy5.app
+Source: https://example.com
 
 ---
 
 ## ניהול רשתות חברתיות שמחבר עסקים ואירועים — La rosé social - by talia
 
-URL: https://la-ros-social-by-talia-74266335.zappy5.app
+URL: https://example.com
 Description: מנהלת רשתות חברתיות לעסקים ולאירועים מיוחדים כמו חתונות ומסיבות חינה. חבילות ניהול מדיה חברתית מותאמות אישית עם טאץ׳ חגיגי ומקצועי. צרי קשר עוד היום!
 
 ניהול רשתות חברתיות שמחבר עסקים ואירועים — La rosé social - by talia
@@ -689,7 +689,7 @@ Description: מנהלת רשתות חברתיות לעסקים ולאירועי�
 
 ## מדיניות פרטיות
 
-URL: https://la-ros-social-by-talia-74266335.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -956,7 +956,7 @@ La rosé social - by talia ("החברה", "אנו", "שלנו") מחויבת ל�
 
 ## הצהרת נגישות
 
-URL: https://la-ros-social-by-talia-74266335.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1232,7 +1232,7 @@ La rosé social - by talia מחויבת להנגיש את השירותים לכ�
 
 ## תנאי שימוש
 
-URL: https://la-ros-social-by-talia-74266335.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1527,7 +1527,7 @@ La rosé social - by talia מספקת Social Media Management דרך האתר. �
 
 ## תודה שפנית אלינו
 
-URL: https://la-ros-social-by-talia-74266335.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: La rosé social - by talia - תודה שפנית אלינו
 
 תודה שפנית אלינו
